@@ -43,6 +43,12 @@ print(f'Tốc độ xử lí cách 2: {time2: .8f} giây')
 def fibonacci_iterative(n):
     if n <= 1:
         return n
+    prev = 0 
+    curr = 1
     for i in range(2,n):
-        
+        next_val = prev + curr
+        prev = curr
+        curr = next_val
+    return curr 
+
 
